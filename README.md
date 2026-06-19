@@ -1,7 +1,6 @@
 <h1 align="left">Canned Cat</h1>
 <body align="left">Currently focused on iOS development, specializing in Swift and SwiftUI. I am deeply committed to continuous learning and personal growth, always striving to stay updated with the latest technologies and trends. Looking ahead, I am also eager to explore cross-platform development.</body>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=autthawigorn&label=Profile%20views&color=0e75b6&style=flat" alt="autthawigorn" /> </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
